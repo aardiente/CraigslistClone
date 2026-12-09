@@ -34,3 +34,17 @@ The main goal I have for this project will be implementing web services into my 
 <br>
 <h2><b>Contact Information:</b></h2>
 
+This project is retired; if you fork this project there are several vulnerabilities that need to be addressed.
+Vulnerabilities
+CVE-2024-21907 High severity
+CVE-2019-8331 Moderate severity
+CVE-2018-20677 Moderate severity
+CVE-2018-20676 Moderate severity
+CVE-2016-10735 Moderate severity
+CVE-2018-14042 Moderate severity
+CVE-2021-21252 High severity
+CVE-2020-11023 Moderate severity
+CVE-2019-11358 Moderate severity
+CVE-2020-11022 Moderate severity
+
+At a glance, it looks like you'll just need to update newtonsoft and jquery; however, I suggest you take a deeper dive into the gaps. 
